@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">TravelGo</div>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="hamburger">
+                ☰
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Explore The World</h1>
+            <p>Discover amazing places at the best prices.</p>
+            <button>Book Now</button>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="section">
+        <h2>Popular Destinations</h2>
+
+        <div class="destination-grid">
+            <div class="card">
+                <img src="./image/paris image.jpg">
+                <h3 class="h3">Paris</h3>
+            </div>
+
+            <div class="card">
+                <img src="./image/bali image.jpg">
+                <h3 class="h3">Bali</h3>
+            </div>
+
+            <div class="card">
+                <img src="./image/dubai2image.jpg">
+                <h3 class="h3">Dubai</h3>
+            </div>
+
+            <div class="card">
+                <img src="./image/maldieves image.jpg">
+                <h3 class="h3">Maldives</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages -->
+    <section id="packages" class="section">
+        <h2>Tour Packages</h2>
+
+        <div class="package-grid">
+            <div class="package-card">
+                <img src="./image/parisTour.jpg">
+                <h3 class="h4">Paris Tour</h3>
+                <p class="p4">5 Days / 4 Nights</p>
+                <span class="span4">$499</span>
+                <button class="b4">Book Now</button>
+            </div>
+
+            <div class="package-card">
+                <img src="./image/baliEscape.jpg">
+                <h3 class="h4">Bali Escape</h3>
+                <p class="p4">7 Days / 6 Nights</p>
+                <span class="span4">$699</span>
+                <button  class="b4">Book Now</button>
+            </div>
+
+            <div class="package-card">
+                <img src="./image/dubaiLuxuary.jpg">
+                <h3 class="h4">Dubai Luxury</h3>
+                <p class="p4">4 Days / 3 Nights</p>
+                <span class="span4">$599</span>
+                <button  class="b4">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section">
+        <h2>Customer Reviews</h2>
+
+        <div class="review-grid">
+            <div class="review-card">
+                <h3>John</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Amazing experience!</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Sarah</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Best trip ever.</p>
+            </div>
+
+            <div class="review-card">
+                <h3>David</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Excellent service.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+
+        <div class="contact-container">
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div class="contact-image">
+                <img src="./image/contactTourPackage.jpg">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+
+            <div>
+                <h3>About Us</h3>
+                <p>Your trusted travel partner.</p>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-linkedin"></i>
+
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p>Home</p>
+                <p>Packages</p>
+                <p>Contact</p>
+            </div>
+
+            <div>
+                <h3>Top Destinations</h3>
+                <p>Paris</p>
+                <p>Bali</p>
+                <p>Dubai</p>
+            </div>
+
+            <div>
+                <h3>Newsletter</h3>
+                <input type="email" placeholder="Email">
+                <button>Subscribe</button>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2025 TravelGo. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
